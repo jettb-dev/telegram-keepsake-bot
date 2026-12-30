@@ -1,0 +1,7 @@
+# Secrets and live data
+*.env
+!settings.example.env
+*.db
+*.db-*
+
+__pycache__/
